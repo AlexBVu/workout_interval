@@ -1,0 +1,7 @@
+Project: Workout Interval
+Author: Alex Vu
+Date: 11/1/25
+
+Description:
+        Delays a beep by a random interval determined by user input while the
+        program runs.
